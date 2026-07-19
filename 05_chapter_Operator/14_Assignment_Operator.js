@@ -14,3 +14,8 @@ console.log(x1);
 x *= 2;        // x = x * 2 → 24
 x /= 4;        // x = x / 4 → 6
 x %= 4; 
+
+
+let x2 = 10;
+x2 *= 20;
+console.log(x2);

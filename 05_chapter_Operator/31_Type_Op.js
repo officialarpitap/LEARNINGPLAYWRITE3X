@@ -7,3 +7,5 @@ console.log(typeof 31.4); // float -> number
 //typeof undefined
 // typeof null -> object
 console.log(typeof []);  // -> object
+
+
