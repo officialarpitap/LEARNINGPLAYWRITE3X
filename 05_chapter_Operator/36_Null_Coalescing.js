@@ -1,6 +1,7 @@
 let amul = null;
 let val = amul ?? "NANDANI Milk";
-console.log(val);
+console.log( val);
+
 
 
 let api_response = null;
